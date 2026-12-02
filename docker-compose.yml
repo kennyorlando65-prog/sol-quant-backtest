@@ -1,0 +1,16 @@
+services:
+  freqtrade:
+    image: freqtradeorg/freqtrade:stable
+    container_name: sol-quant-backtest
+    restart: "no"
+    volumes:
+      - "./user_data:/freqtrade/user_data"
+      - "./config_backtest.json:/freqtrade/config_backtest.json:ro"
+    # Backtest only. No API keys, no live trading, no testnet.
+    command: >
+      backtesting
+      --config /freqtrade/config_backtest.json
+      --strategy RideTheWave
+      --timerange 20260601-20261130
+      --enable-protections
+      --export trades
