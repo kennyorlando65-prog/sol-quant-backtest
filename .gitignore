@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+user_data/backtest_results/
+user_data/data/binance/*.feather
+!user_data/data/binance/.gitkeep
+*.log
+.DS_Store
