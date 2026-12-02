@@ -1,0 +1,7 @@
+# Backtest-only stack. No live trading, no API keys, no testnet.
+freqtrade==2026.9
+TA-Lib==0.8.3
+pandas>=2.0
+numpy>=1.24
+requests>=2.31
+pyarrow>=14.0
